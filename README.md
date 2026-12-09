@@ -1,6 +1,6 @@
 # Employee Management
 
-A FastAPI employee directory with a MySQL-compatible TiDB Cloud database and a local SQLite fallback.
+A React employee directory with a FastAPI backend, a MySQL-compatible TiDB Cloud database, and a local SQLite fallback.
 
 ## Run locally
 
@@ -11,6 +11,8 @@ python3 -m venv .venv
 ```
 
 Open http://127.0.0.1:8000. Without a database configuration, the app uses a local SQLite database. API documentation is available at http://127.0.0.1:8000/docs.
+
+The compiled frontend is included in the repository. After changing React source in `frontend/`, run `npm ci` and `npm run build` to update `static/app.js` before deploying.
 
 ## Connect TiDB Cloud
 

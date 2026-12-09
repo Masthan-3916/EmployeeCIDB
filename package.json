@@ -1,0 +1,16 @@
+{
+  "name": "employee-management-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "esbuild frontend/App.jsx --bundle --minify --jsx=automatic --outfile=static/app.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
